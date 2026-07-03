@@ -25,3 +25,34 @@ GOG Games\Fallout New Vegas\Data
 
 # Utilities
 
+Use the **Manual Download** and follow the instructions provided for each mod. 
+
+### [New Vegas Script Extender (NVSE xNVSE)](https://github.com/xNVSE/NVSE/releases/)
+An updated version of the original NVSE, which extends the scripting capabilities of the game. 
+### Installation instructions
+1. Extract the downloaded archive and move **everything** to the game's **Root** folder.
+```
+7z x nvse_6_4_8.7z
+cp -rf ./nvse_6_4_8/* "/your/prefix/path"
+```
+
+2. After proper install, your **Root** folder should look like this: 
+```
+atimgpud.dll                    goggame-1454587428.ico          nvse_editor_1_4.pdb
+binkw32.dll                     goggame-1454587428.info         nvse_loader.exe
+Data/                           goggame-1454587428.script       nvse_loader.pdb
+EULA.txt                        gog.ico                         nvse_steam_loader.dll
+Fallout_default.ini             goglog.ini                      nvse_steam_loader.pdb
+FalloutNV.exe                   high.ini                        Readme.txt
+FalloutNV.ico                   Launch Fallout - New Vegas.lnk  ssce5432.dll
+FalloutNVLauncher.exe           libvorbis.dll                   support.ico
+Galaxy.dll                      libvorbisfile.dll               unins000.dat
+GalaxyWrp.dll                   low.ini                         unins000.exe
+GDFFalloutNV.dll                MainTitle.wav                   unins000.ini
+Geck.exe                        medium.ini                      unins000.msg
+GECKicon.ico                    nvse_1_4.dll                    VeryHigh.ini
+GECKReadme.txt                  nvse_1_4.pdb                    webcache.zip
+goggame-1454587428.hashdb       nvse_editor_1_4.dll
+```
+
+> If you do not know what the **Root** folder is, read the [Key Terminology](https://vivanewvegas.moddinglinked.com/setup.html#Terminology).
