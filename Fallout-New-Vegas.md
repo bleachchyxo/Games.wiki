@@ -75,3 +75,16 @@ Decompresses the vanilla BSA files to reduce loading times and stuttering. Can a
 1. Extract the archive and run `FNV BSA Decompressor.exe`.
 2. The **Fallout: New Vegas** and **Decompressed Archives** paths should be filled by default (Root folder and Data folder respectively). If they aren't, close the program and re-run your game launcher to generate the required registry key.
 3. Click **Decompress**, wait for the process the finish, then exit the program once finished.
+
+### [Ultimate Edition ESM Fixes Remastered](https://www.nexusmods.com/newvegas/mods/92289)
+
+Optimizes and fixes thousands of records across the base game and DLC plugins to increase performance and stability.
+
+- **Main Files** - Ultimate Edition ESM Fixes Remastered 
+1. Create a directory called **Fixed ESMs** inside your **Wine prefix**.
+2. Extract the archive and run `Installer.exe`
+3. The **Fallout: New Vegas** path should be filled by default (Root folder). If it isn't, close the program and re-run your game launcher to generate the required registry key.
+4. Set the **Mod folder** path field to the one you copied earlier.
+5. Click **Install**, wait for the process the finish, then exit the program once finished.
+
+
