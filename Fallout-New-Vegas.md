@@ -55,4 +55,4 @@ GECKReadme.txt                  nvse_1_4.pdb                    webcache.zip
 goggame-1454587428.hashdb       nvse_editor_1_4.dll
 ```
 
-> If you do not know what the **Root** folder is, read the [Key Terminology](https://vivanewvegas.moddinglinked.com/setup.html#Terminology).
+> If you do not know what the **Root** folder is, read the [Key Terminology](https://github.com/bleachchyxo/Games/wiki/Fallout-New-Vegas#key-terminology).
