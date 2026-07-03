@@ -4,14 +4,14 @@ Once the game is installed, there are two folders from it that will be referred 
 
 - `Root` folder: Where the game is installed.
 ```
-GOG Galaxy\Games\Fallout New Vegas
+GOG Games\Fallout New Vegas
 ```
 (unless you manually changed the installation path). 
 
 - `Data` folder: Where all of the game's assets are located.
 
 ```
-GOG Galaxy\Games\Fallout New Vegas\Data
+GOG Games\Fallout New Vegas\Data
 ```
 
 ## Generating Fresh INI Files
