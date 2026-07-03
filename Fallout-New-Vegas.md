@@ -95,7 +95,7 @@ cp -r ./FixedESMs/* "/your/Data/Folder/path/"
 ### [4GB Patcher](https://www.nexusmods.com/newvegas/mods/62552)
 - **Main Files** - FNV4GB for Linux
 1. Extract the downloaded archive and move the executable file to the game's **Root** folder.
-2. You need to give the executable permission 777.
+2. You need to give the executable permission `777`.
 ```
 sudo chmod +x FalloutNVPatcher
 ```
