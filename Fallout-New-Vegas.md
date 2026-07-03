@@ -111,4 +111,4 @@ NVSE extension with new functions and many engine bug fixes.
 
 - **Main Files** - JIP LN Settings INI
 
-1. Extract **JIP LN NVSE Plugin** and copy the contents into the **Data** folder
+1. Extract **JIP LN NVSE Plugin** and **JIP LN Settings INI** into the **Data** folder
