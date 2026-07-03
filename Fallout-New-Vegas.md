@@ -103,3 +103,11 @@ sudo chmod +x FalloutNVPatcher
 ```
 ./FalloutNVPatcher
 ```
+
+### [JIP LN NVSE Plugin](https://www.nexusmods.com/newvegas/mods/58277)
+NVSE extension with new functions and many engine bug fixes. 
+
+- **Main Files** - JIP LN NVSE Plugin
+
+- **Main Files** - JIP LN Settings INI
+
