@@ -66,3 +66,12 @@ goggame-1454587428.hashdb       nvse_editor_1_4.dll
 
 > If you do not know what the **Root** folder is, read the [Key Terminology](https://github.com/bleachchyxo/Games/wiki/Fallout-New-Vegas#key-terminology).
 
+### [FNV BSA Decompressor](https://www.nexusmods.com/newvegas/mods/65854)
+
+Decompresses the vanilla BSA files to reduce loading times and stuttering. Can also fix certain sound effects not playing. 
+
+- **Main Files** - FNV BSA Decompressor 
+
+1. Extract the archive and run `FNV BSA Decompressor.exe`.
+2. The **Fallout: New Vegas** and **Decompressed Archives** paths should be filled by default (Root folder and Data folder respectively). If they aren't, close the program and re-run your game launcher to generate the required registry key.
+3. Click **Decompress**, wait for the process the finish, then exit the program once finished.
