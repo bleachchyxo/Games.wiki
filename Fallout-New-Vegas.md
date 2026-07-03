@@ -1,3 +1,12 @@
+# Introduction
+
+### Requirements
+
+- Archiving tools (p7zip)
+- The latest GPU drivers (either [Nvidia](https://www.nvidia.com/Download/index.aspx), [AMD](https://www.amd.com/en/support) or [Intel](https://www.intel.com/content/www/us/en/search.html#q=&sort=relevancy&f:@tabfilter=[Downloads]&f:@stm_10385_en=[Graphics])).
+
+- A [Nexus Mods](https://users.nexusmods.com/register) account
+
 # Setup 
 
 ### Key Terminology
@@ -56,3 +65,4 @@ goggame-1454587428.hashdb       nvse_editor_1_4.dll
 ```
 
 > If you do not know what the **Root** folder is, read the [Key Terminology](https://github.com/bleachchyxo/Games/wiki/Fallout-New-Vegas#key-terminology).
+
