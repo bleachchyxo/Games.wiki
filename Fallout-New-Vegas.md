@@ -38,7 +38,7 @@ Use the **Manual Download** and follow the instructions provided for each mod.
 
 ### [New Vegas Script Extender (NVSE xNVSE)](https://github.com/xNVSE/NVSE/releases/)
 An updated version of the original NVSE, which extends the scripting capabilities of the game. 
-### Installation instructions
+#### Installation instructions
 1. Extract the downloaded archive and move **everything** to the game's **Root** folder.
 ```
 7z x nvse_6_4_8.7z
