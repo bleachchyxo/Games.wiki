@@ -86,5 +86,8 @@ Optimizes and fixes thousands of records across the base game and DLC plugins to
 3. The **Fallout: New Vegas** path should be filled by default (Root folder). If it isn't, close the program and re-run your game launcher to generate the required registry key.
 4. Set the **Mod folder** path field to the one you copied earlier.
 5. Click **Install**, wait for the process the finish, then exit the program once finished.
+6. Copy the **Fixed ESMs** content into the **Data** folder.
 
-
+```
+cp -r ./FixedESMs/* "/your/prefix/path/"
+```
