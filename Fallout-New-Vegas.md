@@ -89,5 +89,5 @@ Optimizes and fixes thousands of records across the base game and DLC plugins to
 6. Copy the **Fixed ESMs** content into the **Data** folder.
 
 ```
-cp -r ./FixedESMs/* "/your/prefix/path/"
+cp -r ./FixedESMs/* "/your/Data/Folder/path/"
 ```
