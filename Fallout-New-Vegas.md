@@ -2,7 +2,7 @@
 
 ### Requirements
 
-- Archiving tools (p7zip)
+- Archiving tools (p7zip) sabe q vegas es aqui
 - The latest GPU drivers (either [Nvidia](https://www.nvidia.com/Download/index.aspx), [AMD](https://www.amd.com/en/support) or [Intel](https://www.intel.com/content/www/us/en/search.html#q=&sort=relevancy&f:@tabfilter=[Downloads]&f:@stm_10385_en=[Graphics])).
 - [WineHQ](https://www.winehq.org/)
 - A [Nexus Mods](https://users.nexusmods.com/register) account
