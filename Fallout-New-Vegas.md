@@ -110,8 +110,26 @@ Mod Organizer 2 (MO2) is an open source game mod manager, mainly used for Bethes
 
 1. **Download Mod Organizer 2** from [here](https://www.nexusmods.com/site/mods/874).
 
-2. Once the download has finished, run the installer.
+2. Once the download has finished extract the file.
+```
+7z x Mod\ Organizer\ 2.5.2-ML1.5\ Installer-874-2-5-2-ML1-5-1723840995.7z
+```
+3. Run the installer.
+```
+WINEPREFIX="/path/FalloutNV/" wine ~/Downloads/'Mod Organizer 2.5.2-ML1.5.exe'
+```
+4. Accept the license, click **Next**.
 
-3. Accept the license, click **Next**.
+5. When asked about the install location, change `MO2` to `Viva New Vegas` and click **Next**.
 
-4. When asked about the install location, change `MO2` to `Viva New Vegas` and click **Next**.
+6. On the install components page, use defaults.
+
+7. When asked about the Start Menu folder, change `Mod Organizer` to `Viva New Vegas` and click **Next**.
+
+8. Don't create a Desktop shortcut - we will create our own later.
+
+9. On the final page, click **Install**.
+
+10. Once the installation is complete, ensure that **Launch Mod Organizer** is ticked and click **Finish**.
+
+ 
