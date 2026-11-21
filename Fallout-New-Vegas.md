@@ -73,7 +73,7 @@ WINEPREFIX="/path/FalloutNV/" wine /path/Fallout.new.vegas.ultimate.edition.GOG/
 2. Click **Options** and uncheck the "Create desktop icon""
 3. Install
 > **Do not launch** once finished.
-# Post-Installation
+## Post-Installation
 ### Key Terminology
 
 Once the game is installed, there are two folders from it that will be referred to in the guide often:
