@@ -415,3 +415,39 @@ Enhances the console's abilities to be able to execute and print results from al
 ### Installation instructions
 
 - **Main Files** - Improved Console
+
+---
+### [Console Paste Support](https://www.nexusmods.com/newvegas/mods/65906)
+
+Adds Ctrl+V as a hotkey to paste into the in-game console, along with a few other helpful shortcuts.
+
+### Installation instructions
+
+- **Main Files** - Console Paste
+
+---
+### [Shader Loader - NVSE](https://www.nexusmods.com/newvegas/mods/87814)
+
+Allows loading shaders from loose files.
+
+### Installation instructions
+
+- **Main Files** - Shader Loader - NVSE
+
+---
+### [ISControl Enabler and Ironsights adjuster](https://www.nexusmods.com/newvegas/mods/75417)
+
+Dynamically adds ISControl node system animation support and easy per-weapon sights adjustment. 
+
+###  Installation instructions
+
+- **Main Files** - ISControl
+
+---
+### [No Exit to Main Menu](https://www.nexusmods.com/newvegas/mods/86136)
+
+Removes the Pause Menu option for exiting to the Main Menu, helping prevent issues that can arise from starting a new game after exiting.
+
+### Installation instructions
+
+- **Main Files** - No Exit to Main Menu
