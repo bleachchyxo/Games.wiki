@@ -155,3 +155,9 @@ WINEPREFIX="/path/FalloutNV/" wine ~/Downloads/'Mod Organizer 2.5.2-ML1.5.exe'
 9. If you see a pop-up called **INI file is read-only**, select **Remember my choice** from the drop-down at the bottom then click **Clear the read-only flag**.
 
 10. If you see a pop-up asking to delete a translation plugin, select **Yes**.
+
+### Game Settings
+
+1. Open the game launcher using the **Fallout Launcher** option in MO2.
+
+2. Close the launcher.
