@@ -246,7 +246,7 @@ WINEPREFIX="/path/FalloutNV/" wine ~/Downloads/Installer.exe
 ```
 4. The **Fallout: New Vegas** path should be filled by default (Root folder). If it isn't, close the program and re-run your game launcher to generate the required registry key.
 
-5. Set the **Mod folder** path field to the one you copied earlier.
+5. Set the **Mod folder** path field to the one you created earlier.
 ```
 C:\Modding\Viva New Vegas\mods\Fixed ESMs
 ```
@@ -254,3 +254,36 @@ C:\Modding\Viva New Vegas\mods\Fixed ESMs
 6. Click **Install** and wait for the program to finish, then exit.
 
 7. In Mod Organizer 2, press `F5` to refresh the left pane and **enable Fixed ESMs** by ticking its checkbox.
+
+### [4GB Patcher](https://www.nexusmods.com/newvegas/mods/62552)
+
+These patch allow the game to use up to 4GB of RAM and automatically load xNVSE. 
+
+- **Main Files** - FNV4GB for Linux
+
+1. Unzip the downloaded archive inside the game's **Root** folder.
+```
+unzip 'FNV4GB for Proton-62552-1-5-1627528808.zip' -d "/path/FalloutNV/drive_c/GOG Games/Fallout New Vegas/"
+```
+2. Make extracted file an executable.
+```
+chmod +x /path/FalloutNV/drive_c/GOG\ Games/Fallout\ New\ Vegas/FalloutNVPatcher
+```
+3. Now go into your **Root** folder.
+```
+cd /path/FalloutNV/drive_c/GOG\ Games/Fallout\ New\ Vegas/
+```
+4. Run **FalloutNVPatcher**.
+```
+./FalloutNVPatcher
+```
+You should get in return:
+```
+Patching FalloutNV.exe [GOG]...
+FalloutNV.exe patched!
+```
+Also a file named **FalloutNV_backup.exe** should appear in the game's **Root** folder.
+
+## Mod Organizer Installations
+
+
