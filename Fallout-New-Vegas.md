@@ -286,4 +286,12 @@ Also a file named **FalloutNV_backup.exe** should appear in the game's **Root** 
 
 ## Mod Organizer Installations
 
+### Managed
 
+From now on mods are ready to be installed according to the [instructions](https://vivanewvegas.moddinglinked.com/mo2.html#Instructions) earlier in the guide.
+
+### Creating a Separator in MO2
+
+1. Right-click the empty space in the left pane of MO2 and select **Create separator**.
+
+2. Name the separator **Utilities**.
