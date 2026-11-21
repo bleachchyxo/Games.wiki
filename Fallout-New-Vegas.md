@@ -451,3 +451,5 @@ Removes the Pause Menu option for exiting to the Main Menu, helping prevent issu
 ### Installation instructions
 
 - **Main Files** - No Exit to Main Menu
+
+## Game Configuration
