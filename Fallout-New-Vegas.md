@@ -132,4 +132,26 @@ WINEPREFIX="/path/FalloutNV/" wine ~/Downloads/'Mod Organizer 2.5.2-ML1.5.exe'
 
 10. Once the installation is complete, ensure that **Launch Mod Organizer** is ticked and click **Finish**.
 
- 
+## Installation
+
+### Configuring Mod Organizer 2
+
+1. On the instance creation page, select **Create a portable instance**, click **Next**.
+
+2. Select **New Vegas**, click **Next**.
+
+3. Select **GOG**, click **Next**.
+
+4. When asked about profile settings, **enable all options** and click **Next**.
+
+5. Keep the **default location** file path.
+
+6. On the next page, skip **Connect to Nexus**.
+
+7. On the last page, select **Finish**.
+
+8. If you see a pop-up called **Show tutorial?**, select **No**.
+
+9. If you see a pop-up called **INI file is read-only**, select **Remember my choice** from the drop-down at the bottom then click **Clear the read-only flag**.
+
+10. If you see a pop-up asking to delete a translation plugin, select **Yes**.
