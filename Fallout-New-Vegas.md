@@ -100,6 +100,8 @@ WINEPREFIX="/path/FalloutNV/" wine /mnt/storage/Games/FalloutNV/drive_c/GOG\ Gam
 - If there aren't any pop-ups, navigate to `Documents\My Games\FalloutNV` and delete all INI files, then retry.
 3. Click **OK** then **Exit**.
 
+---
+
 # Mod Organizer 2
 
 Mod Organizer 2 (MO2) is an open source game mod manager, mainly used for Bethesda games known for its ease of use and its ability to keep the game's folder clean. 
@@ -162,6 +164,8 @@ WINEPREFIX="/path/FalloutNV/" wine ~/Downloads/'Mod Organizer 2.5.2-ML1.5.exe'
 
 2. Close the launcher.
 
+---
+
 # Utilities
 
 ## Manual Installations
@@ -199,6 +203,7 @@ GECKicon.ico                    nvse_1_4.dll                    VeryHigh.ini
 GECKReadme.txt                  nvse_1_4.pdb                    webcache.zip
 goggame-1454587428.hashdb       nvse_editor_1_4.dll
 ```
+---
 
 ### [Vanilla BSAs Patcher](https://www.nexusmods.com/newvegas/mods/98738)
 
@@ -223,6 +228,8 @@ WINEPREFIX="/path/FalloutNV/" wine ~/Downloads/Vanilla\ BSAs\ Patcher.exe
 5. Click the **Patch** button.
 
 6. Click ▶️ and wait for the program to finish, then exit.
+
+---
 
 ### [Ultimate Edition ESM Fixes Remastered](https://www.nexusmods.com/newvegas/mods/92289)
 
@@ -255,6 +262,8 @@ C:\Modding\Viva New Vegas\mods\Fixed ESMs
 
 7. In Mod Organizer 2, press `F5` to refresh the left pane and **enable Fixed ESMs** by ticking its checkbox.
 
+---
+
 ### [4GB Patcher](https://www.nexusmods.com/newvegas/mods/62552)
 
 These patch allow the game to use up to 4GB of RAM and automatically load xNVSE. 
@@ -284,14 +293,41 @@ FalloutNV.exe patched!
 ```
 Also a file named **FalloutNV_backup.exe** should appear in the game's **Root** folder.
 
+---
+
 ## Mod Organizer Installations
 
 ### Managed
 
 From now on mods are ready to be installed according to the [instructions](https://vivanewvegas.moddinglinked.com/mo2.html#Instructions) earlier in the guide.
 
+---
+
 ### Creating a Separator in MO2
 
 1. Right-click the empty space in the left pane of MO2 and select **Create separator**.
 
 2. Name the separator **Utilities**.
+
+---
+
+### [JIP LN NVSE Plugin](https://www.nexusmods.com/newvegas/mods/58277)
+
+NVSE extension with new functions and many engine bug fixes. 
+
+### Installation instructions
+
+- **Main Files** - JIP LN NVSE Plugin
+- **Main Files** - JIP LN Settings INI
+
+---
+### [JohnnyGuitar NVSE](https://www.nexusmods.com/newvegas/mods/66927)
+
+Another NVSE extension similar to JIP LN. 
+
+### Installation instructions
+
+- **Main Files** - JohnnyGuitar NVSE
+- **[JohnnyGuitar NVSE - INI Presets](https://www.nexusmods.com/newvegas/mods/86200)**
+
+    - **Main Files** - JohnnyGuitar NVSE - All Tweaks Preset
