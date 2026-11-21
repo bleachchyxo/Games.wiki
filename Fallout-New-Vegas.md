@@ -164,7 +164,7 @@ WINEPREFIX="/path/FalloutNV/" wine ~/Downloads/'Mod Organizer 2.5.2-ML1.5.exe'
 
 # Utilities
 
-## Manual Downloads
+## Manual Installations
 
 The following mods, unlike most others, need to be installed directly into the game's **Root** folder, not through **Mod Organizer 2**.
 
@@ -198,4 +198,28 @@ Geck.exe                        medium.ini                      unins000.msg
 GECKicon.ico                    nvse_1_4.dll                    VeryHigh.ini
 GECKReadme.txt                  nvse_1_4.pdb                    webcache.zip
 goggame-1454587428.hashdb       nvse_editor_1_4.dll
-``` 
+```
+
+### [Vanilla BSAs Patcher](https://www.nexusmods.com/newvegas/mods/98738)
+
+Decompresses archives for better loading time and fixes vanilla audio not playing.
+
+### Installation instructions
+
+- **Main Files** - Vanilla BSAs Patcher 
+
+1. Extract the archive.
+```
+7z x Vanilla\ BSAs\ Patcher\ 98738\ 1.1.1\ 2026-08-16T08-11Z\ uUoQ9Ktw.7z
+```
+2. Run `Vanilla BSAs Patcher.exe`.
+```
+WINEPREFIX="/path/FalloutNV/" wine ~/Downloads/Vanilla\ BSAs\ Patcher.exe
+```
+3. The **Fallout: New Vegas** path should be filled by default. If it isn't, close the program and re-run your game launcher to generate the required registry key.
+
+4. Default settings are recommended, but HDD users should disable decompression.
+
+5. Click the **Patch** button.
+
+6. Click ▶️ and wait for the program to finish, then exit.
