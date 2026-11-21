@@ -105,3 +105,13 @@ WINEPREFIX="/path/FalloutNV/" wine /mnt/storage/Games/FalloutNV/drive_c/GOG\ Gam
 Mod Organizer 2 (MO2) is an open source game mod manager, mainly used for Bethesda games known for its ease of use and its ability to keep the game's folder clean. 
 
 ## Installation
+
+### Installing Mod Organizer 2
+
+1. **Download Mod Organizer 2** from [here](https://www.nexusmods.com/site/mods/874).
+
+2. Once the download has finished, run the installer.
+
+3. Accept the license, click **Next**.
+
+4. When asked about the install location, change `MO2` to `Viva New Vegas` and click **Next**.
