@@ -360,3 +360,58 @@ Resource for expanding and improving the game's limited animation system.
 ### Installation instructions
 
 - **Main Files** - kNVSE
+
+---
+###[UIO - User Interface Organizer](https://www.nexusmods.com/newvegas/mods/57174)
+
+Automatically ensures that multiple HUD extensions work together, as well as fixing many bugs and improving performance.
+
+### Installation instructions
+
+- **Main Files** - UIO - User Interface Organizer
+
+---
+### [hNVSE](https://www.nexusmods.com/newvegas/mods/85748)
+
+An NVSE plugin that adds automatic region list merging, which reduces the amount of patching needed for mods that add new regions.
+
+### Installation instructions
+
+- **Main Files** - hNVSE
+
+---
+### [ITR NVSE](https://www.nexusmods.com/newvegas/mods/96922)
+
+Another script extender plugin featuring new commands and event handlers, bug fixes, and tweaks.
+
+### Installation instructions
+
+- **Main Files** - itr nvse
+- **Main Files** - itr nvse config
+
+---
+### [FNV Mod Limit Fix](https://www.nexusmods.com/newvegas/mods/68714)
+
+Raises the game's file handle limit and improves performance/loading times, even if you are far below it.
+
+### Installation instructions
+
+- **Main Files** - MLF
+
+---
+### [Yvile's Crash Logger](https://www.nexusmods.com/newvegas/mods/82540)
+
+A DLL that logs raw crash data.
+
+### Installation instructions
+
+- **Main Files** - Crash Logger
+
+---
+### [Improved Console (NVSE)](https://www.nexusmods.com/newvegas/mods/70801)
+
+Enhances the console's abilities to be able to execute and print results from all available script commands. Full scripting support inside console, including creating variables and evaluating NVSE expressions (arrays, strings) for easy mod development and prototyping. Mouse wheel scrolling included too.
+
+### Installation instructions
+
+- **Main Files** - Improved Console
