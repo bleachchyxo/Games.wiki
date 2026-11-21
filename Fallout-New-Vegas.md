@@ -331,3 +331,32 @@ Another NVSE extension similar to JIP LN.
 - **[JohnnyGuitar NVSE - INI Presets](https://www.nexusmods.com/newvegas/mods/86200)**
 
     - **Main Files** - JohnnyGuitar NVSE - All Tweaks Preset
+
+---
+### [ShowOff xNVSE Plugin](https://www.nexusmods.com/newvegas/mods/72541)
+
+NVSE plugin adding new functions and engine-level tweaks & bugfixes. 
+
+### Installation instructions
+
+- **Main Files** - ShowOff NVSE
+- **Optional Files** - ShowOff INI
+
+---
+### [NVTF - New Vegas Tick Fix](https://www.nexusmods.com/newvegas/mods/66537)
+
+Fixes micro-stuttering, performance and allows playing at higher framerates (up to a safe maximum of ~120).
+
+### Installation instructions
+
+- **Main Files** - NVTF
+- **Main Files** - NVTF - INI
+
+---
+### [kNVSE Animation Plugin](https://www.nexusmods.com/newvegas/mods/71336)
+
+Resource for expanding and improving the game's limited animation system.
+
+### Installation instructions
+
+- **Main Files** - kNVSE
