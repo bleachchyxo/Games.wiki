@@ -556,3 +556,5 @@ bUseBlurShader=0
 ; Fixes flicker when opening Pip-Boy when its light is on
 fLightEffectFadeDuration=400
 ```
+
+> It is highly recommended to **avoid changing any other INI settings** not in the guide, and to avoid using tools like Bethini. You will realistically not need any other tweaks than the ones already in the guide. 
