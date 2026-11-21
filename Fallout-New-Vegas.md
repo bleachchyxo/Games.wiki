@@ -8,7 +8,67 @@
 - A [Nexus Mods](https://users.nexusmods.com/register) account
 
 # Setup 
+## Creating the enviroment
+Let's start by creating a **wine prefix**, an isolated environment where we will install and configure all the necessary dependencies required to run the game.
 
+```
+mkdir FalloutNV
+```
+You can choose any directory you prefer. **If possible install it on a SSD**.
+> Installing the game on an SSD can significantly reduce loading times and help minimize stuttering.
+
+Now we will turn that directory into a wine prefix:
+```
+WINEPREFIX="/path/FalloutNV" winecfg
+```
+Once the `winecfg` window appers the prefix is created and you can close the window.
+
+## Preparation
+Let's start by installing the **Core Fonts** and **Tahoma** as an example since many Windows applications rely on Microsoft's default fonts for proper text rendering.
+```
+WINEPREFIX="/path/FalloutNV" winetricks --force corefonts tahoma
+```
+### Installing VC++ Redistributables
+
+Most engine mods and tools require Visual C++ Redistributables to be installed. **Winetricks** provides a quick and safe way to install all of them.
+
+```
+WINEPREFIX="/path/FalloutNV" winetricks -q --force \
+    vcrun2005 \
+    vcrun2008 \
+    vcrun2010 \
+    vcrun2012 \
+    vcrun2013 \
+    vcrun2015 \
+    vcrun2017 \
+    vcrun2019 \
+    vcrun2022
+```
+### DXVK
+DXVK converts Direct3D 9, 10, and 11 calls into Vulkan, allowing Windows games to run more efficiently through Wine on Linux.
+
+Since we using [Artix Linux](https://artixlinux.org/) and we need to install from an [AUR](https://aur.archlinux.org/) repository we need to install a lightweight AUR package manager
+```
+sudo pacman -S trizen
+```
+Using trizen we going to download a compiled version of [DXVK](https://github.com/doitsujin/dxvk)
+```
+trizen -S dxvk-bin
+```
+To install DXVK in the wine prefix you need to locate the `setup_dxvk.sh` executable and run the following command;
+```
+WINEPREFIX="/path/" /usr/share/dxvk/setup_dxvk.sh install
+```
+
+# Installation
+Extract the game archive to a temporary location:
+```
+unzip /path/Fallout.new.vegas.ultimate.edition.GOG.zip -d /path/
+```
+Now is time to run the installer
+```
+WINEPREFIX="/path/FalloutNV/" wine /path/Fallout.new.vegas.ultimate.edition.GOG/Fallout.new.vegas.ultimate.edition.GOG/setup_fallout_new_vegas_1.4.0.525_\(12010\).exe
+```
 ### Key Terminology
 
 Once the game is installed, there are two folders from it that will be referred to in the guide often:
