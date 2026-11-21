@@ -557,4 +557,21 @@ bUseBlurShader=0
 fLightEffectFadeDuration=400
 ```
 
-> It is highly recommended to **avoid changing any other INI settings** not in the guide, and to avoid using tools like Bethini. You will realistically not need any other tweaks than the ones already in the guide. 
+> It is highly recommended to **avoid changing any other INI settings** not in the guide, and to avoid using tools like Bethini. You will realistically not need any other tweaks than the ones already in the guide.
+
+---
+### Testing Utilities
+
+1. Restart MO2 (otherwise some plugins might fail to load).
+```
+WINEPREFIX="/path/FalloutNV/" wine /mnt/storage/Games/FalloutNV/drive_c/Modding/Viva\ New\ Vegas/ModOrganizer.exe
+```
+2. Install the [ML Utilities Checker](https://www.nexusmods.com/newvegas/mods/79358) with Mod Organizer 2, just like the previous mods.
+
+3. Launch the game using the **New Vegas** option in MO2 (not **NVSE**).
+
+<img width="1419" height="377" alt="Start Game" src="https://github.com/user-attachments/assets/90f2b9fe-153e-4ba4-9f86-65655b12ea09" />
+
+4. Once the game has reached the main menu, wait a few seconds and you will see a message box from the Utilities Checker.
+
+5. Close the game and disable the **ML Utilities Checker**.
