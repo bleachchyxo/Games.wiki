@@ -223,3 +223,34 @@ WINEPREFIX="/path/FalloutNV/" wine ~/Downloads/Vanilla\ BSAs\ Patcher.exe
 5. Click the **Patch** button.
 
 6. Click ▶️ and wait for the program to finish, then exit.
+
+### [Ultimate Edition ESM Fixes Remastered](https://www.nexusmods.com/newvegas/mods/92289)
+
+Optimizes and fixes thousands of records across the base game and DLC plugins to increase performance and stability. 
+
+### Installation instructions
+
+- **Main Files** - Ultimate Edition ESM Fixes Remastered
+
+1. Create an empty folder called **Fixed ESMs** inside MO2 **Mods** folder.
+```
+mkdir /path/FalloutNV/drive_c/Modding/Viva\ New\ Vegas/mods/"Fixed ESMs"
+```
+2. Extract the downloaded archive.
+```
+7z x Ultimate\ Edition\ ESM\ Fixes\ Remastered\ 92289\ 1.03\ 2026-06-13T09-21Z\ qtgvOCR8.7z
+```
+3. Run `Installer.exe`.
+```
+WINEPREFIX="/path/FalloutNV/" wine ~/Downloads/Installer.exe
+```
+4. The **Fallout: New Vegas** path should be filled by default (Root folder). If it isn't, close the program and re-run your game launcher to generate the required registry key.
+
+5. Set the **Mod folder** path field to the one you copied earlier.
+```
+C:\Modding\Viva New Vegas\mods\Fixed ESMs
+```
+
+6. Click **Install** and wait for the program to finish, then exit.
+
+7. In Mod Organizer 2, press `F5` to refresh the left pane and **enable Fixed ESMs** by ticking its checkbox.
