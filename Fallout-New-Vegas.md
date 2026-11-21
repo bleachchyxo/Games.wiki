@@ -161,3 +161,41 @@ WINEPREFIX="/path/FalloutNV/" wine ~/Downloads/'Mod Organizer 2.5.2-ML1.5.exe'
 1. Open the game launcher using the **Fallout Launcher** option in MO2.
 
 2. Close the launcher.
+
+# Utilities
+
+## Manual Downloads
+
+The following mods, unlike most others, need to be installed directly into the game's **Root** folder, not through **Mod Organizer 2**.
+
+Use the **Manual Download** and follow the instructions provided for each mod.  
+
+### [New Vegas Script Extender (NVSE xNVSE)](https://github.com/xNVSE/NVSE/releases)
+
+An updated version of the original NVSE, which extends the scripting capabilities of the game.
+
+### Installation instructions
+
+From the downloaded archive **extract everything** inside the game's **Root** folder.
+```
+7z x nvse_6_4_9.7z -o"/path/FalloutNV/drive_c/GOG Games/Fallout New Vegas/"
+```
+After proper install, your **Root** folder should look like this:
+```
+ls /path/FalloutNV/drive_c/GOG\ Games/Fallout\ New\ Vegas/
+atimgpud.dll                    goggame-1454587428.ico          nvse_editor_1_4.pdb
+binkw32.dll                     goggame-1454587428.info         nvse_loader.exe
+Data/                           goggame-1454587428.script       nvse_loader.pdb
+EULA.txt                        gog.ico                         nvse_steam_loader.dll
+Fallout_default.ini             goglog.ini                      nvse_steam_loader.pdb
+FalloutNV.exe                   high.ini                        Readme.txt
+FalloutNV.ico                   Launch Fallout - New Vegas.lnk  ssce5432.dll
+FalloutNVLauncher.exe           libvorbis.dll                   support.ico
+Galaxy.dll                      libvorbisfile.dll               unins000.dat
+GalaxyWrp.dll                   low.ini                         unins000.exe
+GDFFalloutNV.dll                MainTitle.wav                   unins000.ini
+Geck.exe                        medium.ini                      unins000.msg
+GECKicon.ico                    nvse_1_4.dll                    VeryHigh.ini
+GECKReadme.txt                  nvse_1_4.pdb                    webcache.zip
+goggame-1454587428.hashdb       nvse_editor_1_4.dll
+``` 
