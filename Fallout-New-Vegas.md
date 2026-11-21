@@ -362,7 +362,7 @@ Resource for expanding and improving the game's limited animation system.
 - **Main Files** - kNVSE
 
 ---
-###[UIO - User Interface Organizer](https://www.nexusmods.com/newvegas/mods/57174)
+### [UIO - User Interface Organizer](https://www.nexusmods.com/newvegas/mods/57174)
 
 Automatically ensures that multiple HUD extensions work together, as well as fixing many bugs and improving performance.
 
