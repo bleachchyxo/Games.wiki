@@ -69,13 +69,18 @@ Now is time to run the installer
 ```
 WINEPREFIX="/path/FalloutNV/" wine /path/Fallout.new.vegas.ultimate.edition.GOG/Fallout.new.vegas.ultimate.edition.GOG/setup_fallout_new_vegas_1.4.0.525_\(12010\).exe
 ```
+1. Accept the eula.
+2. Click **Options** and uncheck the "Create desktop icon""
+3. Install
+> **Do not launch** once finished.
+# Post-Installation
 ### Key Terminology
 
 Once the game is installed, there are two folders from it that will be referred to in the guide often:
 
 - `Root` folder: Where the game is installed.
 ```
-GOG Games\Fallout New Vegas
+/path/FalloutNV/drive_c/GOG\ Games/Fallout\ New\ Vegas/
 ```
 (unless you manually changed the installation path). 
 
