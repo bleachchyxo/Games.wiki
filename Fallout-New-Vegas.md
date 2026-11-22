@@ -599,3 +599,103 @@ Without these offsets, the game has to scan all plugins to find cells, which can
 
 1. Right-click the empty space in the left pane of MO2 and select **Create separator**.
 2. Name the separator **Bug Fixes**.
+
+---
+### [Yukichigai Unofficial Patch - YUP](https://www.nexusmods.com/newvegas/mods/51664)
+
+Fixes thousands of bugs with both the base game and DLCs.
+
+### Installation instructions
+
+- **Main Files** - YUP - Base Game and All DLC
+
+---
+### [Unofficial Patch NVSE Plus](https://www.nexusmods.com/newvegas/mods/71239)
+
+Fixes many bugs like YUP, but takes advantage of NVSE and JIP LN.
+
+### Installation instructions
+
+- **Main Files** - Unofficial Patch NVSE Plus
+
+---
+### [Supplementary Fixes and Tweaks](https://www.nexusmods.com/newvegas/mods/98514)
+
+Small collection of bug fixes and tweaks.
+
+### Installation instructions
+
+- **Main Files** - Supplementary Fixes and Tweaks
+
+---
+### [lStewieAl's Tweaks and Engine Fixes](https://www.nexusmods.com/newvegas/mods/66347)
+
+Collection of many configurable quality of life improvements and bug fixes. Settings can be further enabled/disabled/tweaked in the new **Tweaks** section added to the main menu. 
+
+### Installation instructions
+
+- **Main Files** - Stewie Tweaks
+- [Stewie Tweaks - VNV INI](https://github.com/ModdingLinked/Stewie-Tweaks-INIs/releases/latest)
+
+---
+### [lStewieAl's Engine Optimizations](https://www.nexusmods.com/newvegas/mods/80993)
+
+Rewrites various slow functions in the game to decrease loading/saving time and improve general performance.
+
+### Installation instructions
+
+- **Main Files** - Engine Optimizations
+
+---
+### [Combat Lag Fix (NVSE)](https://www.nexusmods.com/newvegas/mods/71973)
+
+Improves framerate in combat by fixing an engine bug that lowered framerate while attacking an enemy with a health-bar visible.
+
+
+### Installation instructions
+
+- **Main Files** - Fast Weapon Lag Fix
+
+---
+### [VATS Lag Fix](https://www.nexusmods.com/newvegas/mods/84823)
+
+Fixes an issue that caused the game to wait around 1-2 seconds before showing hit percentages in some cases.
+
+### Installation instructions
+
+- **Main Files** - VATS Lag Fix
+
+---
+### [ActorCause Save Bloat Fix](https://www.nexusmods.com/newvegas/mods/80666)
+
+Fixes a save bloating issue related to actors detecting the player, improving save/load speed and decreasing the size of save files by 15-30%. 
+
+### Installation instructions
+
+- **Main Files** - ActorCause Save Bloat Fix
+
+---
+### [Viewmodel Shake Fix - NVSE](https://www.nexusmods.com/newvegas/mods/84443)
+
+Fix for massive shaking during aiming caused by floating point precision loss.
+
+### Installation instructions
+
+- **Main Files** - Viewmodel Shake Fix
+
+---
+### [Iron Sights Aligned](https://www.nexusmods.com/newvegas/mods/81933)
+
+Fixes all iron sights on vanilla weapon meshes using ISControl Enabler.
+
+### Installation instructions
+
+- Main Files - Iron Sights Aligned
+
+  - You will be prompted with a FOMOD installer:
+
+    <ol type="1">
+      <li>Yukichigai's Unofficial Patch</li>
+      <br>
+      <li>Install option 2</li>
+    </ol>
