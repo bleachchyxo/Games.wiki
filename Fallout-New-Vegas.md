@@ -945,3 +945,26 @@ mv ~/Downloads/loadorder.txt .
 ```
 
 4. Press **F5** while you are on MO2 without any menu open.
+
+---
+### Running the game
+
+Due to the way Mod Organizer 2 works, running programs through it is a requirement in order to load mods. This is done in the **top-right corner** of the manager, where the program to run is chosen. Here, **select New Vegas**.
+
+For the sake of convenience you may also **create a shortcut** (right below the Run button) so that you won't have to manually open MO2 each time before playing.
+
+---
+
+## VNV Extended
+
+The next pages are part of the Viva New Vegas Extended portion of the guide, which is **not required in order to play**. This section includes:
+
+- UI and QoL improvements.
+
+- More gameplay features and improvements to get the game up to speed with more recent titles.
+
+- New and restored content, along with enhancements to the DLCs.
+
+- Overhauled balance and game mechanics.
+
+- Improvements to NPC faces, new animations, visual fixes, and overhauled lighting and weathers.
