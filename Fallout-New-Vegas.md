@@ -776,3 +776,156 @@ A collection of tweaks for certain audio files to fix popping issues and other a
 - **Main Files** - Assorted Voice Popping Fixes
 
 - **Main Files** - Elijah Missing Distortion Fix
+
+---
+### [Fallout Alpha Rendering Tweaks - NVSE](https://www.nexusmods.com/newvegas/mods/80316)
+
+Fixes some alpha rendering issues like broken effects when using transparency multisampling.
+
+### Installation instructions
+
+- **Main Files** - Fallout Alpha Rendering Tweaks
+
+---
+### [External Emittance Fix - NVSE](https://www.nexusmods.com/newvegas/mods/80443)
+
+Fixes incorrect exterior emittance handling which leads to particles being black.
+
+### Installation instructions
+
+- **Main Files** - External Emittance Fix
+
+---
+### [LOD Fixes and Improvements - NVSE](https://www.nexusmods.com/newvegas/mods/84171)
+
+Removes LOD limits, improves its quality and fixes some bugs related to it, like broken water LOD culling.
+
+### Installation instructions
+
+- **Main Files** - LOD Fixes and Improvements
+
+- **Main Files** - LOD Fixes and Improvements - INI
+
+---
+### [LOD Flicker Fix - NVSE](https://www.nexusmods.com/newvegas/mods/91705)
+
+Fixes flickering objects caused by lack of depth buffer precision.
+
+### Installation instructions
+
+- **Main Files** - LOD Flicker Fix - NVSE
+
+---
+### [Vanilla Plus Terrain](https://www.nexusmods.com/newvegas/mods/92519)
+
+Improves terrain shading by adding specular lighting, per-pixel fog, and ups the pointlight limit from 3 to 24.
+
+### Installation instructions
+
+- **Main Files** - Vanilla Plus Terrain
+
+- **ptional Files** - Vanilla Plus Terrain - Textures
+
+---
+### [Strip Lights Region Fix](https://www.nexusmods.com/newvegas/mods/73596)
+
+Fixes a vanilla issue about the Strip lights not showing in certain parts of the map.
+
+### Installation instructions
+
+- **Main Files** - Strip Lights Region Fix
+
+---
+### [3rd Person Animation Fixpack](https://www.nexusmods.com/newvegas/mods/85198)
+
+Fixes most animation bugs in 3rd person. 
+
+### Installation instructions
+
+- **Main Files** - 3rd Person Animation Fixpack
+
+---
+### [Third Person Aim Fix NVSE](https://www.nexusmods.com/newvegas/mods/96007)
+
+Fixes shots not hitting the crosshair in 3rd person.
+
+### Installation instructions
+
+- **Main Files** - Third Person Aim Fix
+
+### [Muzzle Flash Light Fix - NVSE](https://www.nexusmods.com/newvegas/mods/81201)
+
+Fixes muzzle flash lights not being culled after shot, leading to game still using them for illumination.
+
+### Installation instructions
+
+- **Main Files** - Muzzle Flash Light Fix
+
+---
+### [Viewmodel Shading Fix - NVSE](https://www.nexusmods.com/newvegas/mods/84781)
+
+Fixes totally wrong specular lighting, and lack of muzzle flash lights on viewmodel.
+
+### Installation instructions
+
+- **Main Files** - Viewmodel Shading Fix - NVSE
+
+---
+### [Blood Decal Flashing Fix](https://www.nexusmods.com/newvegas/mods/87830)
+
+Fixes color overflow in blood decal shaders, which caused colorful flashes on Nvidia DXVK or other GPUs.
+
+### Installation instructions
+
+- **Main Files** - Blood Decal Flashing Fix
+
+---
+### [Depth of Field Fix - NVSE](https://www.nexusmods.com/newvegas/mods/81200)
+
+Fixes depth of field effects bleeding over onto player's viewmodel.
+
+### Installation instructions
+
+- **Main Files** - Depth of Field Fix
+
+---
+### [Landscape Disposition Fix](https://www.nexusmods.com/newvegas/mods/73937)
+
+Fixes several hundred vanilla misplaced objects.
+
+### Installation instructions
+
+- **Main Files** - Landscape Disposition Fix
+
+---
+### [Vanilla Placement Fixes](https://www.nexusmods.com/newvegas/mods/90593)
+
+Fixes hundreds of clipping/floating/misaligned objects.
+
+### Installation instructions
+
+- **Main Files** - Placement Fixes
+
+---
+### [Mostly Fixed FaceGen Tints (NV or TTW)](https://www.nexusmods.com/newvegas/mods/71577)
+
+Fixes the odd skin color you'll see on NPCs, including the player.
+
+### Installation instructions
+
+- **Main Files** - FaceGen Tint Fixes for NV
+
+---
+### [Narrative-Consistent Gameplay Tweaks](https://www.nexusmods.com/newvegas/mods/98584)
+
+Fixes various narrative and logical inconsistencies between dialogue and gameplay.
+
+### Installation instructions
+
+- **Main Files** - Narrative Consistent Gameplay Tweaks
+
+---
+
+
+
+
