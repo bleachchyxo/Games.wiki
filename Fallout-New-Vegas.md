@@ -593,7 +593,7 @@ Without these offsets, the game has to scan all plugins to find cells, which can
 
 ---
 
-## Bug Fixes
+# Bug Fixes
 
 ### Creating a Separator in MO2
 
