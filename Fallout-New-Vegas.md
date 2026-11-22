@@ -925,7 +925,10 @@ Fixes various narrative and logical inconsistencies between dialogue and gamepla
 - **Main Files** - Narrative Consistent Gameplay Tweaks
 
 ---
+# Base Finish
 
+### Applying the Load Order
 
+The final step is to apply the load order of installed plugins. The guide comes with a premade load order file, which ensures all mods are being loaded in correct order, with all conflicts accounted for.
 
-
+1. Download the VNV Load Order from [here](https:\/\/raw.githubusercontent.com/ModdingLinked/Viva-New-Vegas/refs/heads/main/files/loadorder.txt). 
