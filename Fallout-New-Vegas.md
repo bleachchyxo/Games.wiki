@@ -931,4 +931,17 @@ Fixes various narrative and logical inconsistencies between dialogue and gamepla
 
 The final step is to apply the load order of installed plugins. The guide comes with a premade load order file, which ensures all mods are being loaded in correct order, with all conflicts accounted for.
 
-1. Download the VNV Load Order from [here](https://vivanewvegas.moddinglinked.com/13417f19-520c-4129-be24-ac98858bd8b1). 
+1. Download the VNV Load Order from [here](https://vivanewvegas.moddinglinked.com/13417f19-520c-4129-be24-ac98858bd8b1). ( I need to fix the link)
+
+2. Go to your MO2 **profile folder**.
+```
+cd /path/FalloutNV/drive_c/Modding/Viva\ New\ Vegas/profiles/Default/
+```
+
+3. Remove the already existing loadorder.txt and move the one we downloaded to the directory.
+```
+rm loadorder.txt
+mv ~/Downloads/loadorder.txt .
+```
+
+4. Press **F5** while you are on MO2 without any menu open.
