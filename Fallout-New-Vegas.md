@@ -690,7 +690,7 @@ Fixes all iron sights on vanilla weapon meshes using ISControl Enabler.
 
 ### Installation instructions
 
-- Main Files - Iron Sights Aligned
+- **Main Files** - Iron Sights Aligned
 
   - You will be prompted with a FOMOD installer:
 
@@ -699,3 +699,80 @@ Fixes all iron sights on vanilla weapon meshes using ISControl Enabler.
       <br>
       <li>Install option 2</li>
     </ol>
+
+---
+### [New Vegas Mesh Improvement Mod - NVMIM](https://www.nexusmods.com/newvegas/mods/74295)
+
+Optimizations and fixes for over one thousand meshes throughout the base game and DLCs.
+
+### Installation instructions
+
+- **Main Files** - New Vegas Mesh Improvement Mod
+
+- [Viva New Vegas Resources](https://www.nexusmods.com/newvegas/mods/79358)
+
+   - **Miscellaneous Files** - NVMIM - YUP Patch
+
+---
+### [skinned mesh improvement mod](https://www.nexusmods.com/newvegas/mods/82042)
+
+Optimizes and fixes armors, characters and creatures.
+
+### Installation instructions
+
+- **Main Files** - skinned mesh improvement mod
+
+  - You will be prompted with a FOMOD installer:
+
+    <ol type="1">
+      <li>FNV Ultimate Edition</li>
+      <br>
+      <li>Install option 2</li>
+    </ol>
+
+---
+### [PipBoyOn Node Fixes](https://www.nexusmods.com/newvegas/mods/81775)
+
+Fixes multiple Pip-Boy:on nodes in the armor meshes.
+
+### Installation instructions
+
+- **Main Files** - PipBoyOn Node Fixes SMIM
+
+---
+### [Meshes and Collision - Totally Enhanced Nifs (MAC-TEN)](https://www.nexusmods.com/newvegas/mods/83815)
+
+Fixes dozens of meshes across the base game and DLCs.
+
+### Installation instructions
+
+- **Main Files** - MAC-10
+
+---
+### [Items Transformed - Enhanced Meshes (ITEM)](https://www.nexusmods.com/newvegas/mods/85622)
+
+Fixes even more meshes.
+
+### Installation instructions
+
+- **Main Files** - ITEM
+
+---
+### [Climate Control NVSE](https://www.nexusmods.com/newvegas/mods/77205)
+
+Fixes bugs and adds utilities for weather mods.
+
+### Installation instructions
+
+- **Main Files** - Climate Control NVSE
+
+---
+### [Misc Audio Tweaks and Fixes](https://www.nexusmods.com/newvegas/mods/77073)
+
+A collection of tweaks for certain audio files to fix popping issues and other annoyances.
+
+### Installation instructions
+
+- **Main Files** - Assorted Voice Popping Fixes
+
+- **Main Files** - Elijah Missing Distortion Fix
