@@ -575,3 +575,27 @@ WINEPREFIX="/path/FalloutNV/" wine /mnt/storage/Games/FalloutNV/drive_c/Modding/
 4. Once the game has reached the main menu, wait a few seconds and you will see a message box from the Utilities Checker.
 
 5. Close the game and disable the **ML Utilities Checker**.
+
+---
+### Performance boost
+
+Some other mods will boost your game for a more smooth experience.
+
+---
+### [Cell Offset Generator - NVSE](https://www.nexusmods.com/newvegas/mods/92182)
+
+This automated tool generates cell offsets on game startup, **massively reducing stutter** when loading new cells.
+Without these offsets, the game has to scan all plugins to find cells, which can take a lot of time, especially if you have a lot of mods installed.
+
+### Installation instructions
+
+- **Main Files** - Cell Offset Generator - NVSE
+
+---
+
+## Bug Fixes
+
+### Creating a Separator in MO2
+
+1. Right-click the empty space in the left pane of MO2 and select **Create separator**.
+2. Name the separator **Bug Fixes**.
