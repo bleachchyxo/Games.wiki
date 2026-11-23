@@ -976,7 +976,7 @@ The next pages are part of the Viva New Vegas Extended portion of the guide, whi
 
 1. Right-click the empty space in the left pane of MO2 and select *Create separator*.
 
-2. Name the separator *User Interface*.
+2. Name the separator **User Interface**.
 
 ---
 ### [The Mod Configuration Menu](https://www.nexusmods.com/newvegas/mods/42507)
