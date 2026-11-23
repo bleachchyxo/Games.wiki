@@ -968,3 +968,54 @@ The next pages are part of the Viva New Vegas Extended portion of the guide, whi
 - Overhauled balance and game mechanics.
 
 - Improvements to NPC faces, new animations, visual fixes, and overhauled lighting and weathers.
+
+---
+# User Interface
+
+### Creating a Separator in MO2
+
+1. Right-click the empty space in the left pane of MO2 and select *Create separator*.
+
+2. Name the separator *User Interface*.
+
+---
+### [The Mod Configuration Menu](https://www.nexusmods.com/newvegas/mods/42507)
+
+Allows select mods to be configured via a single in-game menu.
+
+### Installation instructions
+
+- **Main Files** - The Mod Configuration Menu (XML FOMOD)
+
+---
+### [MCM Extender](https://www.nexusmods.com/newvegas/mods/93642)
+
+Improves the MCM by adding quality-of-life features, script-free menu creation, support for Scriptrunner MCMs, bug fixes, and more.
+
+### Installation instructions
+
+- **Main Files** - MCM Extender
+
+---
+### [Vanilla UI Plus](https://vivanewvegas.moddinglinked.com/files/Vanilla%20UI%20Plus%20New%20Vegas%209.48.7z)
+
+Improves the user interface without compromising the original style.
+
+---
+### [UI Improvements](https://www.nexusmods.com/newvegas/mods/96240)
+
+Quality of life UI features, improvements, and a few bug fixes.
+
+### Installation instructions
+
+- **Main Files** - UI Improvements
+
+        1. Once the mod has been installed, double-click it in the left pane of MO2.
+
+        2. In the **INI Files** tab, open `config\UII_Config.ini`
+
+        3. Set **ExpandedAttributeInfo** and **ExpandedSkillInfo** to **0**, fixing stutter.
+
+        4. Save your changes.
+
+---
