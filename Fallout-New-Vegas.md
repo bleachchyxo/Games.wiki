@@ -1010,12 +1010,16 @@ Quality of life UI features, improvements, and a few bug fixes.
 
 - **Main Files** - UI Improvements
 
-        1. Once the mod has been installed, double-click it in the left pane of MO2.
-
-        2. In the **INI Files** tab, open `config\UII_Config.ini`
-
-        3. Set **ExpandedAttributeInfo** and **ExpandedSkillInfo** to **0**, fixing stutter.
-
-        4. Save your changes.
+<ol type="1">
+  <li>FNV Ultimate Edition</li>
+  <br>
+  <li>Install option 2</li>
+  <br>
+  <li>Once the mod has been installed, double-click it in the left pane of MO2.</li>
+  <br>
+  <li>In the <strong>INI Files</strong> tab, open <code>config\UII_Config.ini</code>.</li>
+  <br>
+  <li>Set <strong>ExpandedAttributeInfo</strong> and <strong>ExpandedSkillInfo</strong> to <strong>0</strong>, fixing stutter.</li>
+</ol>
 
 ---
