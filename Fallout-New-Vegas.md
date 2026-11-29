@@ -1166,3 +1166,65 @@ Large collection of restored content, consistency fixes, integrated content, and
 - [Viva New Vegas Resources](https://www.nexusmods.com/newvegas/mods/79358)
 
   - **Main Files** - Goodies - Jacobstown Water Fix
+
+---
+
+# Gameplay
+
+---
+
+### Creating a Separator in MO2
+
+  1. Right-click the empty space in the left pane of MO2 and select **Create separator**.
+    
+  2. Name the separator **Gameplay**.
+
+---
+### [Agua Fria - JSawyer Redone](https://www.nexusmods.com/newvegas/mods/94767)
+
+A reworked version of the original JSawyer rebalance. Among the large number of (configurable) changes, here are the highlights:
+
+  - Lower starting Health and Carry Weight.
+  
+  - Slower leveling.
+  
+  - Lower level cap.
+  
+  - Rebalanced Hardcore mode.
+
+### Installation instructions
+
+- **Main Files** - Agua Fria
+
+- **Main Files** - Agua Fria INI
+
+---
+### [Essential DLC Enhancements Merged](https://www.nexusmods.com/newvegas/mods/73803)
+
+A merge of many gameplay improvements for the DLCs, all updated and fixed.
+
+### Installation instructions
+
+- **Main Files** - Essential DLC Enhancements Merged
+
+---
+### [JAM - Just Assorted Mods](https://www.nexusmods.com/newvegas/mods/66666)
+
+Adds a highly configurable set of new modern features such as a quick loot menu, dynamic crosshair, sprinting, and more. Settings can be tweaked using the Mod Configuration Menu found in the in-game pause menu.
+
+
+### Installation instructions
+
+- **Main Files** - Just Assorted Mods
+
+- [Viva New Vegas Resources](https://www.nexusmods.com/newvegas/mods/79358)
+ 
+  - **Main Files** - JAM - VNV Configuration
+
+- [JLM Grab Tweak](https://www.nexusmods.com/newvegas/mods/83847)
+
+  - **Main Files** - JLM Grab Tweak
+
+- [Clean Just Assorted Mods (JAM)](https://www.nexusmods.com/newvegas/mods/82724)
+
+  - **Main Files** - Clean Just Assorted Mods
