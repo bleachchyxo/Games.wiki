@@ -1228,3 +1228,97 @@ Adds a highly configurable set of new modern features such as a quick loot menu,
 - [Clean Just Assorted Mods (JAM)](https://www.nexusmods.com/newvegas/mods/82724)
 
   - **Main Files** - Clean Just Assorted Mods
+
+---
+### [Enhanced Movement](https://www.nexusmods.com/newvegas/mods/85459)
+
+A configurable movement expansion - featuring movement bug fixes, 1st person diagonal movement, enhanced sprint, enhanced sneak, enhanced leaning, animated prone framework, new animations, and more.
+
+### Installation instructions
+
+- **Main Files** - Enhanced Movement
+
+- **Main Files** - Enhanced Movement INI
+
+   1. Once the mod has been installed, double-click it in the left pane of MO2.
+ 
+   2. In the **INI Files** tab, open `config/EnhancedMovement.ini`
+
+   3. The recommended settings for VNV follow, but you're free to configure this differently: 
+
+      - Set **iSprintSpeedBonus** to 50.
+
+      - Set **fAgilitySpeedBonus** to 0.25.
+
+      - Set **iCost_AP** to 0.
+
+   4. Save your changes.
+
+---
+### [B42 Recoil - ESPless](https://www.nexusmods.com/newvegas/mods/90536)
+
+Adds a fully configurable modern recoil implementation.
+
+### Installation instructions
+
+- **Main Files** - B42 Recoil
+
+---
+### [Manual Reload and Ammo Memory](https://www.nexusmods.com/newvegas/mods/65853)
+
+Stop the player automatically reloading when the clip is emptied, and remember ammo types and counts for all player weapons.
+
+### Installation instructions
+
+- **Main Files** - Manual Reload and Ammo Count Memory
+
+---
+### [Better Caravan](https://www.nexusmods.com/newvegas/mods/81002)
+
+Significantly improves the usability of the Caravan minigame. Optionally fixes AI bugs to make them a little smarter.
+
+### Installation instructions
+
+- **Main Files** - Better Caravan
+
+---
+### [Cookable Grenades](https://www.nexusmods.com/newvegas/mods/81678)
+
+Holding a grenade before throwing it decreases its fuse.
+
+### Installation instructions
+
+- **Main Files** - lStewieAl - Cookable Grenades
+
+---
+### [Faster Sleep-Wait](https://www.nexusmods.com/newvegas/mods/66785)
+
+Decreases the delay between hours while waiting or sleeping.
+
+### Installation instructions
+
+- **Main Files** - Faster Sleep Wait
+
+---
+### [Auto-Save Manager](https://www.nexusmods.com/newvegas/mods/67248)
+
+Lightweight mod adding timed autosaves, save slots and incremental/full save hotkeys.
+
+### Installation instructions
+
+- **Main Files** - Save Manager
+
+---
+### [Bad Touch NVSE](https://www.nexusmods.com/newvegas/mods/83782)
+
+Makes fire and shock hazards deal damage.
+
+### Installation instructions
+
+- [KEYWORDS](https://www.nexusmods.com/newvegas/mods/83088)
+
+  - **Main Files** - KEYWORDS
+
+- **Main Files** - Bad Touch NVSE
+
+- **Optional Files** - Bad Touch NVSE - Minimalist Preset
