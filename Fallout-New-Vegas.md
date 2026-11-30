@@ -889,6 +889,15 @@ Fixes depth of field effects bleeding over onto player's viewmodel.
 - **Main Files** - Depth of Field Fix
 
 ---
+### [Depth Resolve - NVSE](https://www.nexusmods.com/newvegas/mods/93991)
+
+Greatly improves both CPU and GPU performance when DoF (underwater, dialogue, kill cams) is used by resolving the depth buffer instead of rendering a new "fake" one. It also provides a crucial requirement for other effects.
+
+### Installation instructions
+
+- **Main Files** - Depth Resolve - NVSE
+
+---
 ### [Landscape Disposition Fix](https://www.nexusmods.com/newvegas/mods/73937)
 
 Fixes several hundred vanilla misplaced objects.
@@ -1322,3 +1331,215 @@ Makes fire and shock hazards deal damage.
 - **Main Files** - Bad Touch NVSE
 
 - **Optional Files** - Bad Touch NVSE - Minimalist Preset
+
+---
+# Visuals
+---
+
+### Creating a Separator in MO2
+
+   1. Right-click the empty space in the left pane of MO2 and select **Create separator**.
+
+   2. Name the separator **Visuals**.
+
+---
+### [Sunshine On My Shoulders](https://www.nexusmods.com/newvegas/mods/96215)
+
+A vanilla+ weather overhaul with extensive configurability.
+
+### Installation instructions
+
+- **Main Files** - Sunshine On My Shoulders
+
+- **Main Files** - Sunshine On My Shoulders INI
+
+---
+### [Atmospheric Lighting Tweaks (Interior Lighting for FNV and TTW)](https://www.nexusmods.com/newvegas/mods/79378)
+
+Makes changes to Image Spaces and Lighting Templates to give interiors a more dynamic and atmospheric look.
+
+### Installation instructions
+
+- **Main Files** - Atmospheric Lighting Tweaks - FNV - YUP
+
+---
+### [Vanilla Plus Tonemapper](https://www.nexusmods.com/newvegas/mods/91500)
+
+Gets rids of the worst cases of white blown outs.
+
+### Installation instructions
+
+- **Main Files** - Vanilla Plus Tonemapper
+
+---
+### [Vanilla Plus Particles](https://www.nexusmods.com/newvegas/mods/94073)
+
+Improves particle and NoLighting effect shading by adding softness around intersections with other geometry (most notably terrain).
+
+### Installation instructions
+
+- **Main Files** - Vanilla Plus Particles
+
+---
+### [MoonlightNVSE](https://www.nexusmods.com/newvegas/mods/77683)
+
+Fixes moonlight by making the moon the light caster instead of the sun.
+
+### Installation instructions
+
+- **Main Files** - MoonlightNVSE
+
+---
+### [High Resolution Water Fog - Water Aliasing Fix](https://www.nexusmods.com/newvegas/mods/78400)
+
+Increases resolution of the water depth render target, significantly reducing aliasing.
+
+### Installation instructions
+
+- **Main Files** - High Resolution Water Fog
+
+---
+### [Simple Character Expansions](https://www.nexusmods.com/newvegas/mods/87763)
+
+Overhauls the face of 170+ NPCs.
+
+### Installation instructions
+
+- **Main Files** - Simple Character Expansions
+
+   - You will be prompted with a FOMOD installer: 
+
+      1. YUP
+
+      2. Goodies (only if you installed [Goodies](https://vivanewvegas.moddinglinked.com/content.html#Goodies))
+ 
+      3. Install
+
+---
+### [DiaMoveNVSE Patched](https://www.nexusmods.com/newvegas/mods/78534)
+
+Enables diagonal movements for the player.
+
+### Installation instructions
+
+- **Main Files** - DiaMoveNVSE Patched
+
+   1. Once the mod has been installed, double-click it in the left pane of MO2.
+
+   2. In the **INI Files** tab, open `NVSE/Plugins/DiaMoveNVSE.ini`
+
+   3. Set **bEnableHeadTurn** to **false**.
+
+   4. Set **fVanityModeXMult** and **fVanityModeYMult** to **30** and **10** respectively.
+
+   5. Save your changes.
+
+---
+### [Smooth True Iron Sights Camera](https://www.nexusmods.com/newvegas/mods/69074)
+
+Aim down sights without the camera snapping to place. Engine plugin, no esps or animation files - compatible with all animation mods.
+
+### Installation instructions
+
+- **Main Files** - Smooth True Ironsights
+
+---
+### [Anniversary Anim Pack](https://www.nexusmods.com/newvegas/mods/70158)
+
+A simple weapon reanimation pack.
+
+### Installation instructions
+
+- **Main Files** - Anniversary Anim Pack
+
+After installing Anniversary Anim Pack, you'll need to **reinstall Iron Sights Aligned** in order to patch the new animations. To do so, follow these steps:
+
+1. Right-click **Iron Sights Aligned** under your list's **Bug Fixes** separator, then click **Reinstall Mod**.
+
+   - If you cleared your downloads folder, you'll have to redownload the mod.
+
+3. You will be prompted with a FOMOD installer:
+
+   1. Anniversary Anim Pack
+
+   2. Yukichigai's Unofficial Patch
+
+   3. Install
+
+4. Click **Replace** when prompted.
+
+5. Move **Iron Sights Aligned** under **Anniversary Anim Pack**.
+
+---
+### [B42 Weapon Inertia](https://www.nexusmods.com/newvegas/mods/64335)
+
+Gives weapons realistic inertia movement.
+
+### Installation instructions
+
+- **Main Files** - B42 Inertia - Scriptrunner
+
+---
+### [B42 Optics - ESPless](https://www.nexusmods.com/newvegas/mods/81641)
+
+Replaces scopes with proper picture-in-picture ones.
+
+### Installation instructions
+
+- **Main Files** - B42 Optics
+
+---
+### [NV Compatibility Skeleton](https://www.nexusmods.com/newvegas/mods/68776)
+
+Allows multiple mods that edit the skeleton mesh to work together, required for B42 Weapon Inertia.
+
+### Installation instructions
+
+- **Main Files** - NVCS Vanilla Weights
+
+---
+### [Special Series - LOD Noise Texture](https://www.nexusmods.com/newvegas/mods/92875)
+
+Custom LOD noise texture that enhances and blends LOD terrain.
+
+### Installation instructions
+
+- **Main Files** - LODN 1.0
+
+---
+### [More Consistent Vanilla Rock Textures (Less Green Clifftops)](https://www.nexusmods.com/newvegas/mods/83515)
+
+Makes the color of the canyon rubble and rock trim throughout most of the Mojave match better with the other meshes.
+
+### Installation instructions
+
+- **Main Files** - More Consistent Vanilla Rock Textures
+
+---
+### [Cloud Upgrade NVSE](https://www.nexusmods.com/newvegas/mods/79612)
+
+Adds pseudo-animated clouds for horizons and panoramic cloud systems.
+
+### Installation instructions
+
+- **Main Files** - Cloud Upgrade
+
+---
+### [3D Rain](https://www.nexusmods.com/newvegas/mods/79652)
+
+Replace the ugly 2D rain with a new 3D version. Rain no longer looks weird when you look up or down.
+
+### Installation instructions
+
+- **Main Files** - 3D Rain
+
+---
+### [Climate Control - Rain](https://www.nexusmods.com/newvegas/mods/79661)
+
+Fixes rain not activating or deactivating correctly, as well as new sounds and textures.
+
+### Installation instructions
+
+- **Main Files** - Climate Control - Rain
+
+- **Optional Files** - Climate Control - 3D Rain
